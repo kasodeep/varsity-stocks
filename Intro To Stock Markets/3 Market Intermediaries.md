@@ -35,7 +35,5 @@ All three accounts operate electronically and are interlinked, giving you a seam
 NSE Clearing Limited and Indian Clearing Corporation (ICCL) are wholly owned subsidiaries of the National Stock Exchange and Bombay Stock Exchange, respectively.
 
 1. Identify the buyer and seller and match the debit and credit process
-2. Ensure no defaults – The clearing corporation also ensures no defaults by either party. 
+2. Ensure no defaults – The clearing corporation also ensures no defaults by either party.
 3. For instance, after selling the shares, the seller should not be able to back out, thereby defaulting in his transaction.
-
-

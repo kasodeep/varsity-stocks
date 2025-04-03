@@ -45,6 +45,3 @@ The company has few options to fund the CAPEX requirement:
 4. Float a bond (this is another form of raising debt).
 5. File for an Initial Public Offer (IPO).
 5. A combination of all the above.
-
-
-
