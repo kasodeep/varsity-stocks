@@ -54,6 +54,6 @@ If you want to sell a share, you need to sell it to a buyer willing to buy it fr
 
 The buyer will buy the shares at a price that they thinks is fair.
 
-The price that the buyer expects is called the ‘bid price.’
+The price that the buyer expects is called the ‘Bid price.’
 
 The bid price is highlighted in blue.

@@ -16,7 +16,7 @@ Hence the value of the company is only to the extent of the cash they own.
 1. The investor who typically invests in such an early stage of business is called a `Venture Capitalist (VC).`
 2. The money that the business gets at this stage is called `Series A` funding.
 3. There is a dilution of shares by the promoter.
-4. The valuation of the business increases
+4. The valuation of the business increases.
 5. All the previous investors (in this case, the two angles) tend to make notional profits on their initial investment.
 
 ### The Banker

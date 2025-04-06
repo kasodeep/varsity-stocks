@@ -9,7 +9,7 @@ The promoter has three advantages in taking his company public:
 Other advantages for filing for an IPO:
 
 1. Provide an exit for early investors.
-2. Reward employees.
+2. Reward employees. (ESOPS)
 3. Improve visibility.
 
 ### Merchant Bankers

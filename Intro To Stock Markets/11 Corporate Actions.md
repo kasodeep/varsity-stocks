@@ -6,6 +6,7 @@
 1. Dividends are portions of profits made by the company, which are distributed to the company’s shareholders.
 2. Dividends are paid on a per-share basis.
 3. The company’s board members at the Annual General Meeting (AGM) decide whether to pay a dividend.
+4. The dividend is also expressed in percentage of Face Value of the share.
 
 ![Dividend Cycle](dividend.png)
 Usually, the time difference between the dividend declaration date and the record date is 30 days.

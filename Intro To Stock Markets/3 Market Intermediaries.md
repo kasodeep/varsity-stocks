@@ -26,7 +26,7 @@ At this stage, you must have realized that the three financial intermediaries op
 
     1. trading account offered by your broker.
     2. demat account offered by the depositary participant.
-    3. Bank account offered by a bank.
+    3. bank account offered by a bank.
 
 All three accounts operate electronically and are interlinked, giving you a seamless experience.
 
