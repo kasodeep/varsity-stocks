@@ -5,7 +5,7 @@
 
 ### The Bullish Engulfing Pattern
     The bullish engulfing pattern is a two candlestick pattern which appears at the bottom of the downtrend.
-![Engulfing Bullish](bull_engulfing.png)
+![Engulfing Bullish](images/bull_engulfing.png)
 
 #### Trend
 
@@ -20,7 +20,7 @@
 
 ### The Bearish Engulfing Pattern
     The bearish engulfing pattern is a two candlestick pattern that appears at the top end of the trend, making it a bearish pattern.
-![Engulfing Bearish](bear_engulfing.png)
+![Engulfing Bearish](images/bear_engulfing.png)
 
 #### Trend
 
@@ -39,7 +39,7 @@
 
 ### The Piercing Pattern
     The piercing pattern is very similar to the bullish engulfing pattern with a minor variation.
-![](piercing.png)
+![](images/piercing.png)
 
 1. However, engulfing should be between 50% and less than 100%.
 2. You can validate this visually or calculate the same.
@@ -47,7 +47,7 @@
 
 ### The Dark Cloud Cover
     The dark cloud cover is very similar to the bearish engulfing pattern with a minor variation.
-![](dark_cloud.png)
+![](images/dark_cloud.png)
 
 1. In a bearish engulfing pattern the red candle on P2 engulfs P1’s blue candle.
 2. However, in a dark cloud cover, the red candle on P2 engulfs about 50 to 100% of P1’s blue candle.

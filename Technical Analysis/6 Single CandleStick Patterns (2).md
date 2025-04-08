@@ -3,7 +3,7 @@
 - The spinning top is a very interesting candlestick. Unlike the Marubuzo, it does not give the trader a trading signal with specific entry or an exit point.
 - The spinning top gives out useful information concerning the current situation in the market.
 
-![Spinning Top](spinning.png)
+![Spinning Top](images/spinning.png)
 - The candles have a small real body.
 - The upper and lower shadow is almost equal.
 
@@ -29,7 +29,7 @@
 3. So, think about the spinning top as `“The calm before the storm”`.
 4. The storm could be in the form of a continuation or a reversal of the trend.
 5. In which way, the price will eventually move is not certain; however, what is certain is the movement itself. One needs to be prepared for both situations.
-![Spinning Down](spin_down.png)
+![Spinning Down](images/spin_down.png)
 
 ### Spinning Tops In UpTrend
 
@@ -37,7 +37,7 @@
 2. The bulls could be consolidating their position before initiating another leg of the up move.
 3. Or the bulls are fatigued and may give way to bears. Hence a correction could be around the corner.
 4. The chances of both these events taking place are equal, i.e. 50%
-![Spinning Up](spin_up.png)
+![Spinning Up](images/spin_up.png)
 
 ### The Dojis
 

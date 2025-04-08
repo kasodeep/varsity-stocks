@@ -8,7 +8,7 @@
 
 - The bar chart, on the other hand, is a bit more versatile.
 - A bar chart displays all four price variables: open, high, low, and close.
-![Bar Chart](bar.png)
+![Bar Chart](images/bar.png)
 - The length of the central line indicates the range for the day. A range can be defined as the difference between the high and low.
 - While the bar chart displays all the four data points, it still lacks a visual appeal. This is probably the biggest disadvantage of a bar chart.
 
@@ -22,14 +22,14 @@
 - The Central real body: The real body, rectangular connects the opening and closing price.
 - Upper shadow: Connects the high point to the close.
 - Lower Shadow: Connects the low point to the open.
-![Bull Img](bull.png)
+![Bull Img](images/bull.png)
 
 #### Bearish Candle
 
 - The Central real body: The real body, rectangular which connects the opening and closing price. However, the opening is at the top end, and the closing is at the rectangle’s bottom end.
 - Upper shadow: Connects the high point to the open.
 - Lower Shadow: Connects the low point to the close.
-![Bear Img](bear.png)
+![Bear Img](images/bear.png)
 
 ### Time Frames
 

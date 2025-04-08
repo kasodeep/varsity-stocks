@@ -15,7 +15,7 @@
 3. The expectation is that with this sudden change in sentiment, there is a surge of bullishness, and this bullish sentiment will continue over the next few trading sessions.
 4. The buying price should be around the closing price of the marubozu.
 5. The price variation is not much when measured in percentage terms, for example, the variation between high and close is 1.8, which as a percentage of high is just 0.17%.
-![Marubozu Bull](marubozu_bull.png)
+![Marubozu Bull](images/marubozu_bull.png)
 Buy Price = Around 1028.4 and Stoploss = 970.0
 
 ### When To Buy
