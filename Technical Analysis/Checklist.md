@@ -12,6 +12,11 @@
   - For a short trade, the high of the pattern should be around the resistance.
 -----------------
 3. Volumes should confirm to the trade
-  - Presence of above average volumes on both buy and sell day
-  - Low volumes are not encouraging and hence do feel free to hesitate to take a trade where the volumes are low
+  - Presence of above average volumes on both buy and sell day.
+  - Low volumes are not encouraging and hence do feel free to hesitate to take a trade where the volumes are low.
+-----------------
+4. Indicators should confirm
+  - Scale the size higher if the confirm
+  - If they don’t confirm, go ahead with the original plan
+- When Indicators confirm, I increase my bet size, but when Indicators don’t confirm I still go ahead with my decision to buy, I scale down my bet size.
 -----------------
