@@ -20,10 +20,10 @@
 ### Note On Settlement
 
 1. Physical Settlement:
-    The buyer of a forward contract pays the full purchase price, and the seller delivers the actual asset.
+   The buyer of a forward contract pays the full purchase price, and the seller delivers the actual asset.
 
 2. Cash Settlement:
-    In a cash settlement, there is no actual delivery or receipt of security. In cash settlement, the buyer and the seller will exchange the cash difference.
+   In a cash settlement, there is no actual delivery or receipt of security. In cash settlement, the buyer and the seller will exchange the cash difference.
 
 ### Risk
 
