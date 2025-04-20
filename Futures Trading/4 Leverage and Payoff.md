@@ -29,7 +29,7 @@
 ### Leverage Calculation (1:10, 1:12)
 
     Leverage = [Contract Value/Margin].
-    1 / Leverage
+    Risk = 1 / Leverage
 
 - Hence for TCS trade the leverage is = [295,250/41,335].
 - 7.14, which is read as 7.14 times or simply as a ratio – 1: 7.14.
