@@ -16,11 +16,14 @@
 1. The company’s annual report:
     - All the information you need for FA is available in the annual report.
     - You can download the annual report from the company’s website for free.
+
 2. Industry-related data:
     - You will need industry data to see how the company under consideration is performing concerning the industry.
-    - Basic data is available for free and is usually published in the industry’s association website
+    - Basic data is available for free and is usually published in the industry’s association website.
+
 3. Access to the news:
     - Daily News helps you stay updated on the latest developments in the industry and the company you are interested in.
     - A good business newspaper or services such as Google Alert can help you stay abreast of the latest news.
+
 4. MS Excel:
     - Although not free, MS Excel can be extremely helpful in fundamental calculations
