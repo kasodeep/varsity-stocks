@@ -23,7 +23,7 @@ Hence the value of the company is only to the extent of the cash they own.
 
     Whenever a company plans such expenditure to improve the overall business, the expenditure is called ‘`Capital Expenditure`’ or simply ‘CAPEX’.
 
-1. The company has made some profits over the last few years; a part of the CAPEX requirement can be funded through the profits. This is also called funding through `internal accruals`.
+1. The company has made some profits over the last few years; a part of the CAPEX requirement can be funded through the profits. This is also called funding through `internal accurals`.
 2. The company can approach another VC and raise another round of VC funding by allotting shares; if they do, it’s called `series B` funding.
 3. The company can approach a bank for a loan. The bank would be happy to tender this loan as the company has been doing fairly well. The loan is also called ‘`Debt.`’
 
