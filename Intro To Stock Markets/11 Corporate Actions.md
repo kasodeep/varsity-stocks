@@ -13,7 +13,7 @@ Usually, the time difference between the dividend declaration date and the recor
 
 #### Balance Sheet
 1. The reason for this price drop is that the dividend amount paid no longer sits on the company’s balance sheet; hence the stock price is adjusted.
-2. A special dividend is non-recurring and happens on a ‘one-time basis.’
+2. A special dividend is non-recurring and happens on a `one-time basis.`
 
 ### Bonus Issue
 1. A bonus issue is a stock dividend allotted by the company to reward the shareholders.
