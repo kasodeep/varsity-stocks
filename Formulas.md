@@ -7,3 +7,13 @@
 #### Absolute Return
 
     [(End/Start) - 1] * 100
+
+### Trade
+
+#### Range
+
+    Range = High - Low
+
+#### Risk to Reward
+
+    Risk / Reward (1.5)

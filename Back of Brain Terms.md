@@ -30,3 +30,21 @@
 #### Market Segments
 
     Capital Market, Futures and Options, Capital Derivative Segments, Wholesale Debt Market.
+
+### Technical Analysis
+
+#### Expectations
+
+    Small Trades, Good Return, Holding Period and Risk.
+
+#### Assumptions
+
+    Markets Discount Everything.
+    History Repeats, Moves in Trend.
+    How > Why.
+
+#### Stick Rules
+
+    Buy Strength and Sell Weakness.
+    Be Flexible, Look for prior Trend.
+    Gaps - Up & Down.

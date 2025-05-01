@@ -33,8 +33,7 @@
 2. The shooting star’s price action is quite powerful, thus making the shooting star a trendy candlestick pattern to trade.
 3. Unlike a paper umbrella, the shooting star does not have a long lower shadow.
 4. Instead, it has a long upper shadow where the shadow’s length is at least twice the length of the real body.
-![Star](simages/tar.png)
-
+![Star](images/star.png)
 
 - The risk-taker initiates the trade the same day after ensuring that the day has formed a shooting star. To confirm this, the trader has to validate:
   - If the current market price is more or less equal to the low price

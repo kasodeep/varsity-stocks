@@ -30,7 +30,7 @@
 
 ### Popular Crossover
 
-1. 9 day EMA with 21 days EMA – use this for short term trades ( upto few trading session)
+1. 9 day EMA with 21 days EMA – use this for short term trades (upto few trading session)
 2. 25 day EMA with 50 days EMA – use this to identify medium-term trade (upto few weeks)
 3. 50 day EMA with 100 Day EMA – use this to identify trades that lasts upto few months
 4. 100 day EMA with 200 days EMA – use this to identify long term trades (investment opportunities), some of them can even last for over a year or more.
