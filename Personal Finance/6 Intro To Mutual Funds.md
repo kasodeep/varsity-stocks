@@ -1,6 +1,6 @@
 ### Understanding the Analogy
 
-![MF Analogy](/images/MF_Analogy.png)
+![MF Analogy](/Personal%20Finance/images/MF_Analogy.png)
 
 1. A fund manager is responsible for your funds.
 2. An Asset Management Company (AMC), is a company where a fund manager works and manages your money.
@@ -8,7 +8,7 @@
 
 ### Deconstructing an AMC
 
-![AMC Structure](/images/AMC_Structure.jpg)
+![AMC Structure](/Personal%20Finance/images/AMC_Structure.jpg)
 
 #### Fund Sponsor
 
