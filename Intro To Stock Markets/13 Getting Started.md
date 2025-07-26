@@ -21,4 +21,4 @@ Once you develop a POV, you add other elements like risk management, timing, mac
 
 4. Outside view – The analyst on TV recommends a buy on the stock; therefore, the stock is a buy.
 
-![POV png](pov.png)
+![POV png](/Intro%20To%20Stock%20Markets/pov.png)

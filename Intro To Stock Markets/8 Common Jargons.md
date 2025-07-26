@@ -33,7 +33,7 @@
 
 ### Square Off
     Square off ­– Square off is a term used to indicate that you intend to close an existing position.
-![Square Off Image](square.png)
+![Square Off Image](/Intro%20To%20Stock%20Markets/square.png)
 
 ### OHLC
     OHLC in stock prices refers to open, high, low, and close.

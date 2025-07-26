@@ -8,7 +8,7 @@
 3. The company’s board members at the Annual General Meeting (AGM) decide whether to pay a dividend.
 4. The dividend is also expressed in percentage of Face Value of the share.
 
-![Dividend Cycle](dividend.png)
+![Dividend Cycle](/Intro%20To%20Stock%20Markets/dividend.png)
 Usually, the time difference between the dividend declaration date and the record date is 30 days.
 
 #### Balance Sheet
@@ -20,7 +20,7 @@ Usually, the time difference between the dividend declaration date and the recor
 2. The shareholders receive these free shares against shares they currently hold. These allotments typically come in a fixed ratio of 1:1, 2:1, 3:1, etc.
 When the bonus shares are issued, the number of shares the shareholder holds will increase, but an investment’s overall value will remain the same.
 
-![Bonus Calc](bonus.png)
+![Bonus Calc](/Intro%20To%20Stock%20Markets/bonus.png)
 Companies issue bonus shares to encourage retail participation, especially when the company’s price per share is very high, and it becomes tough for new investors to buy shares.
 
 ### Stock Split

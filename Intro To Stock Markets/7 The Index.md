@@ -32,7 +32,7 @@ Trading on the index is probably one of the most popular uses of the index.
 
 Majority of the traders in the market trade the index.
 
-Trades such as these are possible through what is known as the ‘Derivative’ segment of the markets.
+Trades such as these are possible through what is known as the `Derivative` segment of the markets.
 
 ### Index Construction Method
 

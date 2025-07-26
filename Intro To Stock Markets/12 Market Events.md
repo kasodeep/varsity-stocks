@@ -38,7 +38,7 @@ A national statistical agency, the Ministry of Statistics and Programme Implemen
 ### Corporate Earnings
 1. Corporate earning season is perhaps one of the important events to which the stocks react.
 2. The listed companies (trading on the stock exchange) must declare their earnings once every quarter, also called the quarterly earnings numbers.
-3. Besides, some companies give an overview of what to expect from the upcoming quarters. This forecast is called ‘corporate guidance.’
+3. Besides, some companies give an overview of what to expect from the upcoming quarters. This forecast is called `corporate guidance.`
 4. Every quarter when the company declares its earnings, the market participants match the earnings with their expectations of how much the company should have earned.
 5. The market participant’s expectation is called the ‘street expectation.’
 

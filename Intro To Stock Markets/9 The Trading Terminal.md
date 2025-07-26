@@ -45,7 +45,7 @@ The trading book keeps track of all the traded orders with `Confirmation Receipt
 ### Offer Price
 The seller will offer the shares at a price that he or she thinks is fair.
 
-The price that the seller offers you is called the ‘Offer Price.’
+The price that the seller offers you is called the `Offer Price.`
 
 The offer price is highlighted in red.
 
@@ -54,6 +54,6 @@ If you want to sell a share, you need to sell it to a buyer willing to buy it fr
 
 The buyer will buy the shares at a price that they thinks is fair.
 
-The price that the buyer expects is called the ‘Bid price.’
+The price that the buyer expects is called the `Bid price.`
 
 The bid price is highlighted in blue.

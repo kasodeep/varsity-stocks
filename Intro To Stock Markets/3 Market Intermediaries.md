@@ -10,7 +10,7 @@ After setting up your account, there are a few standard ways to interact with yo
 
 ### Depository and Depository Participants
 
-Converting a paper format share certificate into a digital format share certificate is called “Dematerialization,” often abbreviated as DEMAT.
+Converting a paper format share certificate into a digital format share certificate is called `Dematerialization`, often abbreviated as DEMAT.
 
 A Depository is a financial intermediary that offers the Demat account service.
 

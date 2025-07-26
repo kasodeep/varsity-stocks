@@ -30,7 +30,7 @@ Once the trade is executed, the shares will be electronically credited to your D
 
 The holding period is the period you intend to hold the stock.
 
-You may be surprised that the holding period could be as short as a few minutes to as long as ‘forever.’
+You may be surprised that the holding period could be as short as a few minutes to as long as `forever.`
 
 ### Absolute Return
     Used for term less than that of a year.
