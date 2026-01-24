@@ -6,7 +6,7 @@
 
 ### What to look for in an Annual Report?
 
-- The two sections, i.e. the ‘Management Statement’ and ‘Management Discussion & Analysis’, are quite important.
+- The two sections, i.e. the `Management Statement` and `Management Discussion & Analysis`, are quite important.
 - The content here is usually broad-based and gives a sense of how the business is positioned.
 - Management Discussion & Analysis’ or ‘MD&A’ is perhaps one of the most important sections in the whole of AR.
 - They discuss the overall economic activity of the country and the business sentiment across the corporate world.

@@ -7,7 +7,7 @@
 ### Trend
     The term ‘trend’ usually refers to the general market direction and its associated momentum in the market.
 
-###  Face value of a stock
+### Face value of a stock
     The face value (FV) or par value indicates the nominal value of a share.
     The face value is important from a corporate action perspective.
 
@@ -26,7 +26,7 @@
     If you have bought the Nifty Index with an expectation that the index will trade higher, you have a long position on Nifty.
 
 ### Short Position
-    Going short or ‘shorting’ is a term used to describe a transaction carried out in a particular order.
+    Going short or `shorting` is a term used to describe a transaction carried out in a particular order.
     If you look at the transaction sequence, I first sold the phone (that I didn’t own) to Rajesh, then bought it later on Flipkart and delivered it to Rajesh.
     I sold it first and bought it later!
     This type of transaction is called a ‘Short Trade.’
